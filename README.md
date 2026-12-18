@@ -5,10 +5,10 @@
   </picture>
 
   <h3>Ruben Allenstein</h3>
-  <p>Softwareentwickler für E-Commerce &amp; KI</p>
+  <p>Softwareentwickler für E-Commerce &amp; AI</p>
 </div>
 
-Ich entwickle bei [Webmatch](https://webmatch.de) Shopware-Lösungen für den Onlinehandel und baue Produkte, in denen KI echte Arbeit leistet. Gerade entsteht MotionUpgrade, eine App, die Tennisschläge per Video analysiert und Spielern in wenigen Minuten konkretes Feedback gibt.
+Ich entwickle bei [Webmatch](https://webmatch.de) Shopware-Lösungen für den Onlinehandel und baue Produkte, in denen AI echte Arbeit leistet. Gerade entsteht MotionUpgrade, eine App, die Tennisschläge per Video analysiert und Spielern in wenigen Minuten konkretes Feedback gibt.
 
 **Schwerpunkte:** Shopware 6 · PHP · Symfony · TypeScript · React Native · Python · LLMs und Computer Vision
 

@@ -10,7 +10,7 @@
 
 Beruflich entwickle ich bei [Webmatch](https://webmatch.de) Shopware-Lösungen für den Onlinehandel und setze AI dort ein, wo sie echte Arbeit abnimmt.
 
-Privat und unabhängig von Webmatch baue ich MotionUpgrade, eine App, die Tennisschläge per Video analysiert und Spielern in wenigen Minuten konkretes Feedback gibt.
+Privat baue ich MotionUpgrade, eine App, die Tennisschläge per Video analysiert und Spielern in wenigen Minuten konkretes Feedback gibt.
 
 **Schwerpunkte:** Shopware 6 · PHP · Symfony · TypeScript · React Native · Python · LLMs und Computer Vision
 
